@@ -1,10 +1,10 @@
 ![Vinicius Cavalheiro — Software developer / Backend and web applications](assets/banner-violet.svg)
 
-### Backend Developer | Java, Spring Boot, SQL & REST APIs
+### Backend & Automation Developer | Python, REST APIs, SQL & AI Workflows
 
-Computer Science student at Universidade Cruzeiro do Sul (expected graduation: June 2028). Looking for backend or software engineering internships and junior roles.
+Computer Science student at Universidade Cruzeiro do Sul (expected graduation: 2027). Looking for Python, backend, automation, or AI-assisted software engineering internships and junior roles.
 
-**English:** C1 Advanced (EF SET 66/100) · **Location:** São Paulo, Brazil (remote across Brazil or hybrid/on-site in SP tech hubs — Campinas, São Paulo, Ribeirão Preto, São Carlos, SJC).
+**English:** C1 Advanced (EF SET 66/100) · **Location:** Araçatuba, SP, Brazil (remote across Brazil/global or hybrid/on-site in Araçatuba, SP).
 
 [Portfolio](https://vinioccode.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/viniciusoccavalheiro/)
 
@@ -21,19 +21,19 @@ Computer Science student at Universidade Cruzeiro do Sul (expected graduation: J
 
 ### Stack
 
-**Primary focus:** Java, Spring Boot, PostgreSQL, Docker, REST APIs, SQL, Automated Testing, Git.  
-**Prior production & academic work:** Python (Flask/FastAPI), TypeScript/JavaScript, C#, C, OAuth2, SQLite.
+**Primary focus:** Python (Flask, FastAPI), REST APIs, Automation, AI Workflows, SQL (SQLite, PostgreSQL), Automated Testing (Pytest), Docker, Git.  
+**Additional experience:** TypeScript/JavaScript, C#, C, OAuth2, Linux/CLI.
 
 Contact: [LinkedIn](https://www.linkedin.com/in/viniciusoccavalheiro/)
 
 <details>
 <summary>Em português</summary>
 
-### Desenvolvedor Backend | Java, Spring Boot, SQL e APIs REST
+### Desenvolvedor Backend e Automação | Python, APIs REST, SQL e Fluxos com IA
 
-Estudante de Ciência da Computação na Universidade Cruzeiro do Sul (conclusão prevista: junho de 2028). Busco estágio ou vaga júnior em desenvolvimento backend ou software.
+Estudante de Ciência da Computação na Universidade Cruzeiro do Sul (conclusão prevista: 2027). Busco estágio ou vaga júnior em Python, backend, automação ou engenharia de software com IA.
 
-**Inglês:** C1 Avançado (EF SET 66/100) · **Localização:** São Paulo, Brasil (remoto no Brasil ou híbrido/presencial em polos de SP — Campinas, São Paulo, Ribeirão Preto, São Carlos, SJC).
+**Inglês:** C1 Avançado (EF SET 66/100) · **Localização:** Araçatuba, SP, Brasil (remoto no Brasil/exterior ou híbrido/presencial em Araçatuba/SP).
 
 [Portfólio](https://vinioccode.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/viniciusoccavalheiro/)
 
@@ -50,8 +50,8 @@ Estudante de Ciência da Computação na Universidade Cruzeiro do Sul (conclusã
 
 ### Stack
 
-**Foco principal:** Java, Spring Boot, PostgreSQL, Docker, APIs REST, SQL, Testes Automatizados, Git.  
-**Experiência prévia (freelas e faculdade):** Python (Flask/FastAPI), TypeScript/JavaScript, C#, C, OAuth2, SQLite.
+**Foco principal:** Python (Flask, FastAPI), APIs REST, Automação, Fluxos com IA, SQL (SQLite, PostgreSQL), Testes Automatizados (Pytest), Docker, Git.  
+**Experiência adicional:** TypeScript/JavaScript, C#, C, OAuth2, Linux/CLI.
 
 Contato: [LinkedIn](https://www.linkedin.com/in/viniciusoccavalheiro/)
 
